@@ -21,7 +21,7 @@
 
 ## 👨‍💻 Summary
 
-Full-stack developer and Computer Science undergraduate specializing in AI & Machine Learning, with a growing focus on backend engineering, scalable APIs, and system design. I build reliable web applications that pair thoughtful user experiences with secure, maintainable server-side systems.
+backend and applied ai engineer and Computer Science undergraduate specializing in AI & Machine Learning, with a growing focus on backend engineering, scalable APIs, and system design. I build reliable web applications that pair thoughtful user experiences with secure, maintainable server-side systems.
 
 My work is especially motivated by practical social impact—from rural-access platforms to campus tools that simplify everyday workflows. I am currently strengthening my knowledge of distributed systems, CI/CD, and machine learning while building production-minded full-stack projects.
 
