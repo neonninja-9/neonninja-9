@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-header.svg" width="100%" alt="Gourav Sharma profile header"/>
 
-<a href="https://gouravdev-zeta.vercel.app/">
+<a href="https://gourav-sharma-portfolio.onrender.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=89B4FA&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=100&lines=Building+real-world+tech+with+social+impact+%F0%9F%8C%8D;C%2B%2B+%7C+Python+%7C+JavaScript+%7C+System+Design;Backend+APIs+%7C+Cloud+%7C+DevOps" alt="Typewriter animation" />
 </a>
 
